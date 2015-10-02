@@ -2,23 +2,28 @@
 
 # Contents
 
-* [Getting started](../Getting-Started)
-  * Requirements
-  * Download and installation
-  * Adding APIUnit to your execution path
-    * Windows
-    * Linux
-  * Basic usage
-    * Hello, world test
-* Tests
-  * Making API requests
-  * Validating text
-    * Exact match
-    * RegEx
-    * Field type and length
-  * Output / main body
-  * Headers
-* Test groups
-* Suites
-* Test file syntax reference
-* Examples
+* [Getting started](Getting-Started)
+  * [Requirements](Getting-Started#requirements)
+  * [Download and installation](Getting-Started#download-and-installation)
+  * [Adding APIUnit to your execution path](Getting-Started#adding-apiunit-to-your-execution-path)
+    * [Windows](Getting-Started#windows)
+    * [Linux](Getting-Started#linux)
+  * [Basic usage](Getting-Started#basic-usage)
+    * [Hello, world test](Getting-Started#hello-world-test)
+* [Tests](Tests)
+  * [Universal language of APIs](Tests#universal-language-of-apis)
+  * [Making API requests](Tests#making-api-requests)
+  * [Validating text](Tests#validating-text)
+    * [Output / main body](Tests#output-main-body)
+    * [Response Headers](Tests#response-headers)
+      * [HTTP status code / message](Tests#http-status-code-and-message)
+* [Response validation](Response-Validation)
+  * [Exact match](Response-Validation#exact-match)
+  * [Regular expressions](Response-Validation#regular-expressions)
+  * [Field type and length](Response-Validation#field-type-and-length)
+  * [Objects and arrays](Response-Validation#objects-and-arrays)
+* [Test groups and suites](Test-Groups-and-Suites)
+  * [Test groups](Test-Groups-and-Suites#test-groups)
+  * [Suites](Test-Groups-and-Suites#suites)
+* [Test file syntax reference](Test-File-Syntax)
+* [Examples](Examples)
