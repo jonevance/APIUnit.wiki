@@ -9,6 +9,7 @@
 | query |  | | X | Data to be appended to URI as a query string |
 | [headers](Tests#response-headers) | X | X | X | Validation tests to apply to the response headers |
 | [output](Tests#output-main-body) | X | X | X | Validation tests to apply to the main response body |
+| [requestheaders](#request-headers) | X | X | X | Custom HTTP headers to send |
 
 
 ##### Base URI
@@ -56,3 +57,24 @@ The above will result in an HTTP request like this:
 A suite or test can have an explicit name.  This name will be used for filenames and script names, and therefore must be unique.
 If you do not specify a name for a suite or a test, APIUnit will attempt to generate one based on other factors, but if this
 is impossible, you will receive the error "Test name is not unique."  You should then specify a name for the offending test.
+
+
+##### Request Headers 
+
+In addition to the standard headers that will be sent and the [authentication](#username-and-password) that can be
+simplified, you may send custom headers along with the request.  For example, to test caching support, you may send
+the "If-Modified-Since" header like so:
+
+```json
+{
+  "test":
+  {
+    "requestheaders":
+    {
+      "If-Modified-Since": "2015-10-02 20:00:00"
+    },
+    "method": "get",
+    "uri": "http://apiunit.popelli.com/helloworld.html"
+  }
+}
+```
