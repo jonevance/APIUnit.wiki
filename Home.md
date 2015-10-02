@@ -2,9 +2,14 @@
 
 # Contents
 
-* Getting started
+* [Getting started](../Getting-Started)
+  * Requirements
   * Download and installation
-  * Hello, world test
+  * Adding APIUnit to your execution path
+    * Windows
+    * Linux
+  * Basic usage
+    * Hello, world test
 * Tests
   * Making API requests
   * Validating text
