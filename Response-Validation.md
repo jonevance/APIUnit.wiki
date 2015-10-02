@@ -1,4 +1,4 @@
-1. **Exact match**
+#### Exact match
   
    The response text must match your validation text byte-for-byte:
     ```json
@@ -12,7 +12,7 @@
 
     If the response body contains anything other than exactly "Hello, world" then the test will fail.
     
-1. **Regular Expressions**
+#### Regular Expressions
   
    The response text must match your validation [regular expression](http://www.regular-expressions.info/):
     ```json
@@ -36,7 +36,7 @@
     * hi buddy
     * abcdefghijklmnopqrstuvwxyz
     
-1. **Field Type and Length**
+#### Field Type and Length
     
    The response text must be an appropriate type and length:
     ```json
@@ -56,7 +56,7 @@
     | &lt;string(N,M)&gt; | a string of at least N characters and at most M | (assuming 2,4): ab, 09, TBD | a, Hello                  | 
     | &lt;string(M)&gt;   | same as &lt;string(0,M)&gt;                     | (assuming N of 2): ab, 11   | abc, x                    | 
 
-1. **Objects and Arrays**
+#### Objects and Arrays
 
     To indicate that a result field should be an object or an array, simply create is as the field you wish to test:
     ```json
