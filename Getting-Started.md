@@ -1,5 +1,3 @@
-# Getting started
-
 ### Requirements
 
 APIUnit requires [PHPUnit](https://phpunit.de) and [PHP cURL](http://php.net/manual/en/book.curl.php).
