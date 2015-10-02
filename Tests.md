@@ -5,8 +5,8 @@ definition does not mandate a programming language or technique.  APIs can be wr
 C/C++.  As such, APIUnit has been designed to allow API developers to test individual calls (what we will consider an
 "API Unit") by specifying tests in what has become a virtually universal API language: [JSON](http://json.org).
 
-A test, [test group](../Test-Groups) or a full [test suite](../Suites) is defined in a single JSON file.  For the simplest 
-example of such a file, see the [Hello, world example](../Getting-Started#hello-world-test). 
+A test, [test group](Test-Groups) or a full [test suite](Suites) is defined in a single JSON file.  For the simplest 
+example of such a file, see the [Hello, world example](Getting-Started#hello-world-test). 
 
 ### Making API requests
  
@@ -72,10 +72,10 @@ field similar to the "query" field above:
 
 Now you have initiated a call and downloaded the result.  What next?  You'll want to actually test the results, right?
 You can test a variety of sections, including the [full output / main body](#output-main-body), the 
-[response headers](#response-headers) and the [HTTP status code and text](#http-status-code-message).
+[response headers](#response-headers) and the [HTTP status code and text](#http-status-code-and-message).
 
 For more information about the types of validation that can be performed, skip ahead to 
-[response validation](../Response-Validation).  All of the response validation techniques are applicable to
+[response validation](Response-Validation).  All of the response validation techniques are applicable to
 all of the following sections.
 
 #### Output / Main Body
@@ -93,7 +93,7 @@ field in your test object:
 ```
 #### Response Headers
 
-Any response headers can be tested by specifying a "headers" field in your test object, inside a [test suite](../Suites) (which
+Any response headers can be tested by specifying a "headers" field in your test object, inside a [test suite](Suites) (which
 would apply the header test to all tests in the suite) or in the main body of the JSON (which would apply the test to all
 tests in all suites in the file).
 
@@ -135,7 +135,7 @@ In the main body:
 }
 ```
 
-##### HTTP Status Code and Text
+##### HTTP Status Code and Message
 
 Although not technically HTTP headers, of course, for the purposes of APIUnit validation, the response status code
 and message are treated as such with the special header names "HTTPStatusCode" and "HTTPStatusMessage."  For example, 
@@ -152,3 +152,5 @@ to test that a status code of 200 is returned:
   }
 }
 ```
+
+
