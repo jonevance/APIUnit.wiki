@@ -37,6 +37,47 @@ And the following responses would fail:
 * hi buddy
 * abcdefghijklmnopqrstuvwxyz
     
+Any parenthized portion of your expressions will be saved globally for use later within the [test group](Test-Groups-and-Suites) 
+or [suite](Test-Groups-and-Suites#suites) in URIs, queries or data posts / puts using common $N notation.  For example:
+
+```json
+"test":
+[
+  {
+    "uri": "http://apiunit.popelli.com/Customers",
+    "method": "get",
+    "output":
+    {
+      "Customers":
+      [
+        {
+          "ID": "/([0-9])+/",
+          "First": "<string(64)>",
+          "Last": "<string(128)>"
+        }
+      ]
+    }
+  }, 
+  {
+    "uri": "http://apiunit.popelli.com/Customers/$1",
+    "method": "delete"
+  }, 
+  {
+    "uri": "http://apiunit.popelli.com/Customers/$2",
+    "method": "put",
+    "data":
+    {
+      "First": "Bob",
+      "Last": "Smith"
+    }
+  } 
+]
+```
+The first test retrieves a list of customers and validates the ID code, first and last name; however, note that the digits
+of the ID code are within parentheses, so they are stored for later use.  The second test, therefore, is deleting the first
+customer in the list and the second test is updating the second customer in the list.
+
+    
 ### Field Type and Length
     
 The response text must be an appropriate type and length:
