@@ -56,6 +56,7 @@ The response text must be an appropriate type and length:
 | &lt;char&gt;        | same as &lt;char(1)&gt;                         | a, 2, B                     | ab, Hello                 | 
 | &lt;string(N,M)&gt; | a string of at least N characters and at most M | (assuming 2,4): ab, 09, TBD | a, Hello                  | 
 | &lt;string(M)&gt;   | same as &lt;string(0,M)&gt;                     | (assuming N of 2): ab, 11   | abc, x                    | 
+| &lt;email&gt;       | a valid email address                           | mail@gmail.com              | gmail.com, Hello          | 
 
 ### Objects and Arrays
 
